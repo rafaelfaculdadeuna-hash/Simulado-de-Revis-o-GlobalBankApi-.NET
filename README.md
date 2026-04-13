@@ -1,0 +1,1 @@
+# Simulado-de-Revis-o-GlobalBankApi-.NET
